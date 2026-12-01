@@ -130,30 +130,33 @@
 
   /* Mode dua ruangan (mode_ruang = both) */
   .duo{display:none}
-  .stage.dual .duo{display:block;position:absolute;left:4.4cqw;right:4.4cqw;top:14.6cqw;height:25cqw}
+  .stage.dual .duo{display:block;position:absolute;left:4.4cqw;right:4.4cqw;top:14.6cqw;height:24cqw}
   .stage.dual .token-card{display:none}
-  .stage.dual .label-row{padding:0 3cqw;justify-content:space-between}
+  .stage.dual .label-row{display:none}
   .stage.dual .label,.stage.dual .label-row::before,.stage.dual .label-row::after{display:none}
   .stage.dual .info .card:nth-child(3),.stage.dual .info .card:nth-child(5){display:none}
-  .dsep{position:absolute;left:50%;top:5.6cqw;height:18.6cqw;width:.2cqw;margin-left:-.1cqw;background:#2f7fe0;opacity:.55}
+  /* Panel info bersegmen (Kegiatan | Gelombang | Sesi) di tengah */
+  .stage.dual .info{left:19cqw;right:19cqw;top:41.4cqw;height:6.4cqw;gap:0;overflow:hidden;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:3.2cqw;box-shadow:0 .4cqw 1.4cqw rgba(11,45,115,.18)}
+  .stage.dual .info .card{padding:0 .9cqw;gap:.8cqw;background:none;border:0;border-radius:0;box-shadow:none}
+  .stage.dual .info .card + .card{border-left:.15cqw solid #c9ddf5}
+  .stage.dual .info .ico{width:3.8cqw;height:3.8cqw}
+  .stage.dual .info .sep{height:4cqw}
+  .dsep{position:absolute;left:50%;top:4.6cqw;height:16.5cqw;width:.2cqw;margin-left:-.1cqw;background:linear-gradient(180deg,rgba(47,127,224,0),#2f7fe0 25%,#2f7fe0 75%,rgba(47,127,224,0))}
   .dhalf{position:absolute;top:0;bottom:0;width:calc(50% - 1.2cqw)}
   .dh1{left:0}.dh2{right:0}
   .dtabwrap{position:absolute;top:0;left:0;right:0;height:5cqw;display:flex;justify-content:center;align-items:flex-end}
   .dtab{max-width:calc(100% - 4cqw);overflow:hidden;white-space:nowrap;font-size:2.4cqw;font-weight:800;line-height:1.25;letter-spacing:.02em;text-align:center;color:#fff;padding:.35em 1.3em .3em;border-radius:1em 1em 0 0;background:linear-gradient(180deg,#1a58c2,#0c3a91);clip-path:polygon(4% 0,96% 0,100% 100%,0 100%)}
-  .stage.cd .dtab{max-width:calc(100% - 11cqw)}
-  .stage.cd .dh1 .dtabwrap{justify-content:flex-end;padding-right:3cqw}
-  .stage.cd .dh2 .dtabwrap{justify-content:flex-start;padding-left:3cqw}
-  .dcard{position:absolute;top:4.6cqw;left:0;right:0;height:14cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
+  .dcard{position:absolute;top:4.6cqw;left:0;right:0;height:16.5cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
   .dtok{font-weight:900;font-size:6cqw;letter-spacing:.06em;padding-left:.06em;line-height:1;white-space:nowrap;color:#d7141f}
   .dbadge{display:none;position:absolute;top:-1.3cqw;right:1.4cqw;padding:.3cqw 1.3cqw;border-radius:2cqw;background:#d7141f;color:#fff;font-weight:800;font-size:1.3cqw;line-height:1.2;letter-spacing:.04em;box-shadow:0 .3cqw .8cqw rgba(0,0,0,.25)}
   .dcard.baru .dbadge{display:block}
   .dcard.blink{animation:cardBlink 1s ease-in-out 10}
   .dcard.blink .dtok{animation:tokBlink 1s ease-in-out 10}
-  .dppl{position:absolute;top:19.6cqw;left:0;right:0;height:4.6cqw;display:flex;align-items:center;padding:0 1.1cqw;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:1.3cqw;box-shadow:0 .4cqw 1.2cqw rgba(11,45,115,.15)}
-  .dico{width:3.2cqw;height:3.2cqw;border-radius:50%;background:linear-gradient(180deg,#1f6fe0,#0d4cb5);display:flex;align-items:center;justify-content:center;flex:none}
+  .dppl{position:absolute;top:19.3cqw;left:0;right:0;margin:0 auto;width:fit-content;max-width:78%;height:3.6cqw;display:flex;align-items:center;padding:0 2.2cqw 0 .5cqw;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:1.8cqw;box-shadow:0 .5cqw 1.4cqw rgba(11,45,115,.22)}
+  .dico{width:2.6cqw;height:2.6cqw;border-radius:50%;background:linear-gradient(180deg,#1f6fe0,#0d4cb5);display:flex;align-items:center;justify-content:center;flex:none}
   .dico svg{width:56%;height:56%}
-  .dsepv{width:.15cqw;height:3cqw;margin:0 1.1cqw;background:var(--navy);flex:none}
-  .dpv{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;font-weight:800;font-size:2.2cqw;line-height:1.2;color:#e4600a}
+  .dsepv{width:.15cqw;height:2.2cqw;margin:0 1cqw;background:var(--navy);flex:none}
+  .dpv{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;font-weight:800;font-size:2cqw;line-height:1.2;color:#e4600a}
 
   /* Kartu info */
   .info{position:absolute;left:1.4cqw;right:1.4cqw;top:41cqw;height:7cqw;display:flex;gap:1cqw}
@@ -438,6 +441,8 @@
       }
       fitText($("dTab" + i)); fitText($("dPpl" + i));
     });
+    const f1 = parseFloat(getComputedStyle($("dTab1")).fontSize), f2 = parseFloat(getComputedStyle($("dTab2")).fontSize), tf = Math.min(f1, f2) + "px";
+    $("dTab1").style.fontSize = tf; $("dTab2").style.fontSize = tf;
   }
   function fitAll(){
     fitToken();
