@@ -136,25 +136,24 @@
   .stage.dual .label,.stage.dual .label-row::before,.stage.dual .label-row::after{display:none}
   .stage.dual .info .card:nth-child(3),.stage.dual .info .card:nth-child(5){display:none}
   /* Panel info bersegmen (Kegiatan | Gelombang | Sesi) di tengah */
-  .stage.dual .info{left:19cqw;right:19cqw;top:41.7cqw;height:6.4cqw;gap:0;overflow:hidden;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:3.2cqw;box-shadow:0 .4cqw 1.4cqw rgba(11,45,115,.18)}
+  .stage.dual .info{left:19cqw;right:19cqw;top:41.3cqw;height:6.4cqw;gap:0;overflow:hidden;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:3.2cqw;box-shadow:0 .4cqw 1.4cqw rgba(11,45,115,.18)}
   .stage.dual .info .card{padding:0 .9cqw;gap:.8cqw;background:none;border:0;border-radius:0;box-shadow:none}
   .stage.dual .info .card + .card{border-left:.15cqw solid #c9ddf5}
   .stage.dual .info .ico{width:3.8cqw;height:3.8cqw}
   .stage.dual .info .sep{height:4cqw}
-  .dsep{position:absolute;left:50%;top:4.6cqw;height:14cqw;width:.2cqw;margin-left:-.1cqw;background:linear-gradient(180deg,rgba(47,127,224,0),#2f7fe0 25%,#2f7fe0 75%,rgba(47,127,224,0))}
+  .dsep{position:absolute;left:50%;top:4.6cqw;height:18cqw;width:.2cqw;margin-left:-.1cqw;background:linear-gradient(180deg,rgba(47,127,224,0),#2f7fe0 25%,#2f7fe0 75%,rgba(47,127,224,0))}
   .dhalf{position:absolute;top:0;bottom:0;width:calc(50% - 1.2cqw)}
   .dh1{left:0}.dh2{right:0}
-  .dtabwrap{position:absolute;top:0;left:0;right:0;height:5cqw;display:flex;justify-content:center;align-items:flex-end}
-  .dtab{max-width:calc(100% - 4cqw);overflow:hidden;white-space:nowrap;font-size:2.4cqw;font-weight:800;line-height:1.25;letter-spacing:.02em;text-align:center;color:#fff;padding:.35em 1.3em .3em;border-radius:1em 1em 0 0;background:linear-gradient(180deg,#1a58c2,#0c3a91);clip-path:polygon(4% 0,96% 0,100% 100%,0 100%)}
-  .dt1{line-height:1.05}
-  .dt2{font-size:.76em;line-height:1.15;min-height:1.15em;font-weight:700;color:#ffd866}
-  .dcard{position:absolute;top:4.6cqw;left:0;right:0;height:14cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
+  .dtabwrap{position:absolute;top:0;left:0;right:0;height:5cqw;padding-left:2.4cqw;display:flex;justify-content:flex-start;align-items:flex-end}
+  .dtab{max-width:calc(100% - 8cqw);overflow:hidden;white-space:nowrap;font-size:2.4cqw;font-weight:800;line-height:1.25;letter-spacing:.02em;text-align:center;color:#fff;padding:.35em 1.3em .3em;border-radius:1em 1em 0 0;background:linear-gradient(180deg,#1a58c2,#0c3a91);clip-path:polygon(4% 0,96% 0,100% 100%,0 100%)}
+  .dt2{color:#ffd866}
+  .dcard{position:absolute;top:4.6cqw;left:0;right:0;height:18cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
   .dtok{font-weight:900;font-size:6cqw;letter-spacing:.06em;padding-left:.06em;line-height:1;white-space:nowrap;color:#d7141f}
   .dbadge{display:none;position:absolute;top:-1.3cqw;right:1.4cqw;padding:.3cqw 1.3cqw;border-radius:2cqw;background:#d7141f;color:#fff;font-weight:800;font-size:1.3cqw;line-height:1.2;letter-spacing:.04em;box-shadow:0 .3cqw .8cqw rgba(0,0,0,.25)}
   .dcard.baru .dbadge{display:block}
   .dcard.blink{animation:cardBlink 1s ease-in-out 10}
   .dcard.blink .dtok{animation:tokBlink 1s ease-in-out 10}
-  .dppl{position:absolute;top:19.8cqw;left:0;right:0;margin:0 auto;width:fit-content;max-width:78%;height:3.6cqw;display:flex;align-items:center;padding:0 2.2cqw 0 .5cqw;background:linear-gradient(180deg,#fff,#eef6ff);border:.15cqw solid #a9d0fb;border-radius:1.8cqw;box-shadow:0 .5cqw 1.4cqw rgba(11,45,115,.22)}
+  .dppl{display:none}
   .dico{width:2.6cqw;height:2.6cqw;border-radius:50%;background:linear-gradient(180deg,#1f6fe0,#0d4cb5);display:flex;align-items:center;justify-content:center;flex:none}
   .dico svg{width:56%;height:56%}
   .dsepv{width:.15cqw;height:2.2cqw;margin:0 1cqw;background:var(--navy);flex:none}
@@ -224,12 +223,12 @@
   <section class="duo" id="duo">
     <div class="dsep"></div>
     <div class="dhalf dh1">
-      <div class="dtabwrap"><div class="dtab" id="dTab1"><div class="dt1">TOKEN</div><div class="dt2" id="dRoom1"></div></div></div>
+      <div class="dtabwrap"><div class="dtab" id="dTab1"><span class="dt1">TOKEN</span> <span class="dt2" id="dRoom1"></span></div></div>
       <div class="dcard" id="dCard1"><span class="dbadge">BARU</span><div class="dtok" id="dTok1">------</div></div>
       <div class="dppl"><div class="dico"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="3"/><circle cx="5.500" cy="9.500" r="2.200"/><circle cx="18.500" cy="9.500" r="2.200"/><path d="M6.500 19c0-3.300 2.500-5.500 5.500-5.500s5.500 2.200 5.500 5.500zM1 18c0-2.400 1.700-4 4.200-4 .9 0 1.700.2 2.300.6-1 1-1.600 2.300-1.800 3.400zM23 18c0-2.400-1.700-4-4.200-4-.9 0-1.700.2-2.300.6 1 1 1.600 2.300 1.800 3.400z"/></svg></div><div class="dsepv"></div><div class="dpv" id="dPpl1">-</div></div>
     </div>
     <div class="dhalf dh2">
-      <div class="dtabwrap"><div class="dtab" id="dTab2"><div class="dt1">TOKEN</div><div class="dt2" id="dRoom2"></div></div></div>
+      <div class="dtabwrap"><div class="dtab" id="dTab2"><span class="dt1">TOKEN</span> <span class="dt2" id="dRoom2"></span></div></div>
       <div class="dcard" id="dCard2"><span class="dbadge">BARU</span><div class="dtok" id="dTok2">------</div></div>
       <div class="dppl"><div class="dico"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="3"/><circle cx="5.500" cy="9.500" r="2.200"/><circle cx="18.500" cy="9.500" r="2.200"/><path d="M6.500 19c0-3.300 2.500-5.500 5.500-5.500s5.500 2.200 5.500 5.500zM1 18c0-2.400 1.700-4 4.200-4 .9 0 1.700.2 2.300.6-1 1-1.600 2.300-1.800 3.400zM23 18c0-2.400-1.700-4-4.200-4-.9 0-1.700.2-2.300.6 1 1 1.600 2.300 1.800 3.400z"/></svg></div><div class="dsepv"></div><div class="dpv" id="dPpl2">-</div></div>
     </div>
