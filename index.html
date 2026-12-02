@@ -64,6 +64,8 @@
   }
   .logo{width:8cqw;height:8cqw;object-fit:contain;flex:none}
   .logo-ph{width:8cqw;height:8cqw;border-radius:50%;background:#dbe9fb;flex:none}
+  .logo,.logo-ph{position:relative}
+  .deco{position:absolute;left:0;top:0;width:13cqw;height:6cqw}
   .divider{width:.18cqw;height:5cqw;background:var(--navy);flex:none}
   .school{flex:1;font-weight:800;font-size:3.3cqw;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:uppercase}
   .school-block{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:.35cqw}
@@ -141,15 +143,18 @@
   .stage.dual .info .card + .card{border-left:.15cqw solid #c9ddf5}
   .stage.dual .info .ico{width:3.8cqw;height:3.8cqw}
   .stage.dual .info .sep{height:4cqw}
-  .dsep{position:absolute;left:50%;top:4.6cqw;height:18cqw;width:.2cqw;margin-left:-.1cqw;background:linear-gradient(180deg,rgba(47,127,224,0),#2f7fe0 25%,#2f7fe0 75%,rgba(47,127,224,0))}
+  .dsep{position:absolute;left:50%;top:3cqw;height:17cqw;width:.2cqw;margin-left:-.1cqw;background:linear-gradient(180deg,rgba(47,127,224,0),#2f7fe0 25%,#2f7fe0 75%,rgba(47,127,224,0))}
   .dhalf{position:absolute;top:0;bottom:0;width:calc(50% - 1.2cqw)}
   .dh1{left:0}.dh2{right:0}
-  .dtabwrap{position:absolute;top:0;left:0;right:0;height:5cqw;padding-left:2.4cqw;display:flex;justify-content:flex-start;align-items:flex-end}
-  .dtab{max-width:calc(100% - 8cqw);overflow:hidden;white-space:nowrap;font-size:2.4cqw;font-weight:800;line-height:1.25;letter-spacing:.02em;text-align:center;color:#fff;padding:.35em 1.3em .3em;border-radius:1em 1em 0 0;background:linear-gradient(180deg,#1a58c2,#0c3a91);clip-path:polygon(4% 0,96% 0,100% 100%,0 100%)}
-  .dt2{color:#ffd866}
-  .dcard{position:absolute;top:4.6cqw;left:0;right:0;height:18cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
+  .dcard{position:absolute;top:0;left:0;right:0;height:22.6cqw;background:#fff;border:.2cqw solid #3b8ff0;border-radius:2cqw;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 .8cqw 2cqw rgba(11,45,115,.2)}
+  .drib{flex:none;height:4.6cqw;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:2.4cqw;letter-spacing:.06em;color:#fff;background:linear-gradient(180deg,#1a58c2,#0c3a91)}
+  .dtokwrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+  .droom{flex:none;height:4cqw;margin:0 3cqw .4cqw;display:flex;align-items:center}
+  .dl{flex:1;height:.14cqw;background:#bcd7f5}
+  .droom.empty .dl{visibility:hidden}
+  .droomt{max-width:70%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 .8em;font-weight:800;font-size:2cqw;line-height:1.3;color:#e4600a}
   .dtok{font-weight:900;font-size:6cqw;letter-spacing:.06em;padding-left:.06em;line-height:1;white-space:nowrap;color:#d7141f}
-  .dbadge{display:none;position:absolute;top:-1.3cqw;right:1.4cqw;padding:.3cqw 1.3cqw;border-radius:2cqw;background:#d7141f;color:#fff;font-weight:800;font-size:1.3cqw;line-height:1.2;letter-spacing:.04em;box-shadow:0 .3cqw .8cqw rgba(0,0,0,.25)}
+  .dbadge{display:none;position:absolute;top:1.2cqw;right:1.4cqw;padding:.3cqw 1.3cqw;border-radius:2cqw;background:#d7141f;color:#fff;font-weight:800;font-size:1.3cqw;line-height:1.2;letter-spacing:.04em;box-shadow:0 .3cqw .8cqw rgba(0,0,0,.25)}
   .dcard.baru .dbadge{display:block}
   .dcard.blink{animation:cardBlink 1s ease-in-out 10}
   .dcard.blink .dtok{animation:tokBlink 1s ease-in-out 10}
@@ -188,6 +193,7 @@
   <div class="top-bar"></div>
 
   <header class="header">
+    <svg class="deco" viewBox="0 0 130 60" aria-hidden="true"><path d="M100 0C86 20 48 30 0 34L0 44C52 40 92 26 100 0Z" fill="#1565d8"/><path d="M100 0C92 26 52 40 0 44L0 52C56 48 96 32 100 0Z" fill="#f7a11a"/><path d="M100 0C96 32 56 48 0 52L0 57C60 54 98 36 100 0Z" fill="#fff"/></svg>
     <img class="logo" id="logo" alt="Logo sekolah" hidden>
     <div class="logo-ph" id="logoPh"></div>
     <div class="divider"></div>
@@ -223,13 +229,11 @@
   <section class="duo" id="duo">
     <div class="dsep"></div>
     <div class="dhalf dh1">
-      <div class="dtabwrap"><div class="dtab" id="dTab1"><span class="dt1">TOKEN</span> <span class="dt2" id="dRoom1"></span></div></div>
-      <div class="dcard" id="dCard1"><span class="dbadge">BARU</span><div class="dtok" id="dTok1">------</div></div>
+      <div class="dcard" id="dCard1"><div class="drib">TOKEN<span class="dbadge">BARU</span></div><div class="dtokwrap"><div class="dtok" id="dTok1">------</div></div><div class="droom"><i class="dl"></i><span class="droomt" id="dRoom1"></span><i class="dl"></i></div></div>
       <div class="dppl"><div class="dico"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="3"/><circle cx="5.500" cy="9.500" r="2.200"/><circle cx="18.500" cy="9.500" r="2.200"/><path d="M6.500 19c0-3.300 2.500-5.500 5.500-5.500s5.500 2.200 5.500 5.500zM1 18c0-2.400 1.700-4 4.200-4 .9 0 1.700.2 2.300.6-1 1-1.600 2.300-1.800 3.400zM23 18c0-2.400-1.700-4-4.200-4-.9 0-1.700.2-2.300.6 1 1 1.600 2.300 1.800 3.400z"/></svg></div><div class="dsepv"></div><div class="dpv" id="dPpl1">-</div></div>
     </div>
     <div class="dhalf dh2">
-      <div class="dtabwrap"><div class="dtab" id="dTab2"><span class="dt1">TOKEN</span> <span class="dt2" id="dRoom2"></span></div></div>
-      <div class="dcard" id="dCard2"><span class="dbadge">BARU</span><div class="dtok" id="dTok2">------</div></div>
+      <div class="dcard" id="dCard2"><div class="drib">TOKEN<span class="dbadge">BARU</span></div><div class="dtokwrap"><div class="dtok" id="dTok2">------</div></div><div class="droom"><i class="dl"></i><span class="droomt" id="dRoom2"></span><i class="dl"></i></div></div>
       <div class="dppl"><div class="dico"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="3"/><circle cx="5.500" cy="9.500" r="2.200"/><circle cx="18.500" cy="9.500" r="2.200"/><path d="M6.500 19c0-3.300 2.500-5.500 5.500-5.500s5.500 2.200 5.500 5.500zM1 18c0-2.400 1.700-4 4.200-4 .9 0 1.700.2 2.300.6-1 1-1.600 2.300-1.800 3.400zM23 18c0-2.400-1.700-4-4.200-4-.9 0-1.700.2-2.300.6 1 1 1.600 2.300 1.800 3.400z"/></svg></div><div class="dsepv"></div><div class="dpv" id="dPpl2">-</div></div>
     </div>
   </section>
@@ -440,10 +444,10 @@
         const ls = size * 0.06 + extra;
         el.style.letterSpacing = ls + "px"; el.style.paddingLeft = ls + "px";
       }
-      fitText($("dTab" + i)); fitText($("dPpl" + i));
+      fitText($("dRoom" + i)); fitText($("dPpl" + i));
     });
-    const f1 = parseFloat(getComputedStyle($("dTab1")).fontSize), f2 = parseFloat(getComputedStyle($("dTab2")).fontSize), tf = Math.min(f1, f2) + "px";
-    $("dTab1").style.fontSize = tf; $("dTab2").style.fontSize = tf;
+    const f1 = parseFloat(getComputedStyle($("dRoom1")).fontSize), f2 = parseFloat(getComputedStyle($("dRoom2")).fontSize), tf = Math.min(f1, f2) + "px";
+    $("dRoom1").style.fontSize = tf; $("dRoom2").style.fontSize = tf;
   }
   function fitAll(){
     fitToken();
@@ -487,7 +491,7 @@
     [1, 2].forEach(i => {
       const sfx = i === 1 ? "" : "_2", tok = txt(data, "token" + sfx), room = txt(data, "ruangan" + sfx), ppl = txt(data, "jumlah_peserta" + sfx);
       $("dTok" + i).textContent = tok === "" ? "-" : tok;
-      $("dRoom" + i).textContent = room;
+      $("dRoom" + i).textContent = room; $("dRoom" + i).parentElement.classList.toggle("empty", !room);
       $("dPpl" + i).textContent = ppl === "" ? "-" : ppl;
       if(lastMode === "both" && lastDual[i - 1] !== null && tok !== lastDual[i - 1]) announceDual(i);
       lastDual[i - 1] = tok;
